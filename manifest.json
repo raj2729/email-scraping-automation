@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Email Scraping Automation",
+    "version": "1.0",
+    "description": "Extract first names from contact list and copy to clipboard.",
+    "permissions": ["scripting", "activeTab", "clipboardWrite"],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icon2.png",
+            "32": "icon2.png",
+            "48": "icon2.png",
+            "128": "icon2.png"
+        }
+    },
+    "icons": {
+        "16": "icon2.png",
+        "32": "icon2.png",
+        "48": "icon2.png",
+        "128": "icon2.png"
+    },
+    "host_permissions": ["<all_urls>"]
+}

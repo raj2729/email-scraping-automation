@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Extract Info</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                padding: 15px;
+                width: 240px;
+            }
+            button {
+                padding: 10px;
+                margin-bottom: 10px;
+                width: 100%;
+                cursor: pointer;
+                color: black;
+                font-weight: 400;
+                border: solid black 1px;
+                border-radius: 4px;
+            }
+
+            /* Apollo button */
+            #copyApolloNamesEmails {
+                background-color: rgb(255, 198, 10);
+            }
+
+            /* PitchBook button */
+            #copyPBTeamNamesEmails {
+                background-color: rgb(41, 92, 137);
+                color: white;
+            }
+
+            #status {
+                margin-top: 10px;
+                font-size: 13px;
+                color: green;
+            }
+        </style>
+    </head>
+    <body>
+        <button id="copyApolloNamesEmails">
+            Copy Apollo First Names & Emails
+        </button>
+
+        <button id="copyPBTeamNamesEmails">
+            Copy Pitchbook First Names & Emails
+        </button>
+
+        <div id="status"></div>
+
+        <script src="popup.js"></script>
+    </body>
+</html>
